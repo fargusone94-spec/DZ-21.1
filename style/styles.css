@@ -1,0 +1,46 @@
+p {
+	     color: green;
+	     font-size: 40px ;
+     }
+.menu {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 1rem;
+	background-color: #015958;
+	color: white;
+	box-shadow: 0 10px 15px -3px rgb(0, 0, 0 / 0.1);
+	bockground-bottom: 4px soled #63b3eb;
+}
+.menu:hover {
+     background-color: #4a5568;
+}
+.menu.link {
+color: white;
+font-weight: 600;
+padding: 0.5rem 1rem;
+border-radius: 0.5rem;
+text-decoration: none;
+}
+#megazaolovok {
+	fort-size 
+}
+body {
+    font-family: Arial;
+    background-color: #f5f5f5;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+.profile-photo {
+    width: 250px;
+    border-radius: 20px;
+}
+
+.short-info {
+    font-size: 18px;
+    color: #333;
+}
